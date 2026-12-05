@@ -44,7 +44,7 @@ directory itself is never touched).
 |------|-------|-----|--------|
 | ex1  | 1.0000 | 1.0 | pass |
 | p01  | 0.6131 | 0.4 | pass |
-| p02  | 0.4693 | 0.4 | pass |
+| p02  | 0.6131 | 0.4 | pass |
 | p03  | 0.7654 | 0.4 | pass |
 | p04  | 0.6164 | 0.4 | pass |
 | p05  | 0.6367 | 0.4 | pass |
@@ -56,7 +56,7 @@ directory itself is never touched).
 | p11  | 1.0000 | 0.4 | pass |
 | p12  | 1.0000 | 0.4 | pass |
 
-Total **10.0085 / 13**, all 13 pass. Runtime 106-286 ms per case
+Total **10.1523 / 13**, all 13 pass. Runtime 106-286 ms per case
 (cap 2,000 ms). Two runs per case produce byte-identical output.
 Simulated grader run as `nobody` (uid 65534) into a root-owned 0777
 output directory: exit 0, answer file 0644.

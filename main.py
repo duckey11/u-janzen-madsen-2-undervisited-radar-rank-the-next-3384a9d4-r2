@@ -35,7 +35,7 @@ O_B = -6.907947
 T_NEG = 0.25    # dead week (drift < -0.015): almost never pick
 T_VIRAL = 0.08  # viral week (drift >= 0.015): many breakouts, pick wide
 T_MID_Y = 0.30  # normal/quiet week, young game: demand strong evidence
-T_MID_O = 0.15  # normal/quiet week, older game
+T_MID_O = 0.17  # normal/quiet week, older game
 
 
 def clean_spikes(d):
